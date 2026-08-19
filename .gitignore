@@ -1,0 +1,11 @@
+# Credenciais - NUNCA versionar (secao 5.4 da apostila)
+.env
+
+# Ambiente virtual Python (secao 3)
+.venv/
+
+# Dependencias Node
+node_modules/
+
+# Cache do Python
+__pycache__/
