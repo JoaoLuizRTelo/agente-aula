@@ -7,5 +7,9 @@
 # Dependencias Node
 node_modules/
 
-# Cache do Python
+# Cache do Python e do pytest
 __pycache__/
+.pytest_cache/
+
+# Dados da turma - nao versionar dados de alunos (ver AGENTS.md)
+turma.csv
